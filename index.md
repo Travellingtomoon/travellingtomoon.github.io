@@ -42,15 +42,15 @@ Only seminars in which I served as the main speaker are listed below.
 - [Google Scholar](https://scholar.google.com/citations?user=pA8Qq1oAAAAJ&hl=zh-CN)
 - [LinkedIn](www.linkedin.com/in/hangyue-zhu-b10b52307)
 - [Bilibili](https://space.bilibili.com/76576445)
+- [PhotoVogue](https://www.vogue.com/photovogue/photographers/419285)
 
-## Achievements
+## Beyond Mathematics
 - Finished half marathon within 2 hours, May 4, 2025, at Nanhaizi Park, Beijing.
 - Finished half marathon within 2 hours, 2022, at Xi'an.
 - Runner-up, U19 Division, China Amateur Athletic Union (CAAU) Basketball League, Beijing Region, 2020.
 - Fourth Place, U19 Division, China Amateur Athletic Union (CAAU) Basketball League, Beijing Region, 2018.
 
-## More info
-I am also interested in basketball and photography, although I really do not have enough time for both. My [PhotoVogue Homepage](https://www.vogue.com/photovogue/photographers/419285) has a small selection of my photographs due to the upload policy. I occasionally post new photos there. Two of my previously photos were also selected and published on *Healthy China Observation* Vol.8, 2023.
+I am also interested in photography, although I really do not have enough time for it. My [PhotoVogue Homepage](https://www.vogue.com/photovogue/photographers/419285) has a small selection of my photographs due to the upload policy. I occasionally post new photos there. Two of my previously photos were also selected and published on *Healthy China Observation* Vol.8, 2023.
 
 ## Contact
 School of Mathematical Sciences, University of Chinese Academy of Sciences.<br>
