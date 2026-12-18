@@ -50,7 +50,7 @@ Only seminars in which I served as the main speaker are listed below.
 - Runner-up, U19 Division, China Amateur Athletic Union (CAAU) Basketball League, Beijing Region, 2020.
 - Fourth Place, U19 Division, China Amateur Athletic Union (CAAU) Basketball League, Beijing Region, 2018.
 
-I am also interested in photography, although I really do not have enough time for it. My [PhotoVogue Homepage](https://www.vogue.com/photovogue/photographers/419285) has a small selection of my photographs due to the upload policy. I occasionally post new photos there. Two of my previously photos were also selected and published on *Healthy China Observation* Vol.8, 2023.
+I am also interested in photography, although I really do not have enough time for it. My [PhotoVogue Homepage](https://www.vogue.com/photovogue/photographers/419285) has a small selection of my photographs due to the upload policy. I occasionally post new photos there. Two of my previously photos were also published on *Healthy China Observation*, Vol.8, 2023.
 
 ## Contact
 School of Mathematical Sciences, University of Chinese Academy of Sciences.<br>
