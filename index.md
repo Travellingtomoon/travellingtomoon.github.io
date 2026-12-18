@@ -5,7 +5,7 @@ layout: default
 ## About me
 
 <div class="portrait-intro">
-  <p>Hi! I am Hangyue Zhu (朱杭越), currently a PhD candidate at the University of Chinese Academy of Sciences, under the supervision of <a href="https://people.ucas.ac.cn/~xxjiao">Prof. Xiaoxiang Jiao (焦晓祥)</a>.</p>
+  <p>Hi! I am 朱杭越 (Hangyue Zhu), currently a PhD candidate at the University of Chinese Academy of Sciences, under the supervision of <a href="https://people.ucas.ac.cn/~xxjiao">Prof. 焦晓祥 (Xiaoxiang Jiao)</a>.</p>
   {% include portrait-stack.html %}
 </div>
 
@@ -38,7 +38,7 @@ Only seminars in which I served as the main speaker are listed below.
 - **An introduction to Almgren-Pitts min-max theory**. At Northwestern Polytechnical University, Nov. 21, 2026. [Slides](1121slides.pdf); [Poster](1121poster.pdf).
 
 ## Links
-- [ResearchGate Homepage](https://www.researchgate.net/profile/Hangyue-Zhu-2?ev=hdr_xprf)
+- [ResearchGate](https://www.researchgate.net/profile/Hangyue-Zhu-2?ev=hdr_xprf)
 - [Google Scholar](https://scholar.google.com/citations?user=pA8Qq1oAAAAJ&hl=zh-CN)
 - [LinkedIn](www.linkedin.com/in/hangyue-zhu-b10b52307)
 - [Bilibili](https://space.bilibili.com/76576445)
