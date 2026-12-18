@@ -34,7 +34,7 @@ Only seminars in which I served as the main speaker are listed below.
   - Topic: real analysis.
 
 ### Talks
-- **Interlacing of the Volume and Half-Volume Spectra**. At University of Chinese Academy of Sciences, Nov. 5, 2026. [Paper](https://arxiv.org/pdf/2611.07801)
+- **Interlacing of the Volume and Half-Volume Spectra**. At University of Chinese Academy of Sciences (Yuquan Rd. Campus), Nov. 5, 2026. [Paper](https://arxiv.org/pdf/2611.07801)
 - **An introduction to Almgren-Pitts min-max theory**. At Northwestern Polytechnical University, Nov. 21, 2026. [Slides](1121slides.pdf); [Poster](1121poster.pdf).
 
 ## Links
