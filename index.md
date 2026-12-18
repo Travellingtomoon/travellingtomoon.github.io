@@ -5,14 +5,14 @@ layout: default
 ## About me
 
 <div class="portrait-intro">
-  <p>Hi! I am 朱杭越 (Hangyue Zhu), currently a PhD candidate at the University of Chinese Academy of Sciences, under the supervision of <a href="https://people.ucas.ac.cn/~xxjiao">Prof. 焦晓祥 (Xiaoxiang Jiao)</a>.</p>
+  <p>Hi! I am 朱杭越 (Hangyue Zhu), currently a PhD candidate at the University of Chinese Academy of Sciences, under the supervision of <a href="https://people.ucas.ac.cn/~xxjiao">Prof. Xiaoxiang Jiao</a>.</p>
   {% include portrait-stack.html %}
 </div>
 
 ## Education
 - **Ph. D. candidate in pure mathematics**. School of Mathematical Sciences, University of Chinese Academy of Sciences, 2024-current. Supervisor: Prof. Xiaoxiang Jiao.
 - **B. Sc. in mathematics and applied mathematics**. School of Mathematics and Statistics, Northwestern Polytechnical University. 2020-2024.
-  - Undergraduate Thesis: *Digital Light Processing of Triply Periodic Minimal Surface-Structured beta-TCP Scaffolds*. Advisors: Prof. Dongshuang Hou from NPU and Prof. Shuo Yin from TCD.
+  - Undergraduate Thesis: *Digital Light Processing of Triply Periodic Minimal Surface-Structured beta-TCP Scaffolds*. Advisors: Dongshuang Hou from NPU and Shuo Yin from TCD.
 - **Visiting Research Student**. Department of Mechanic, Manufacturing and Biomedical Engineering, School of Engineering, Trinity College Dublin. 2024.
   - Conducted Undergraduate Thesis. 
 
