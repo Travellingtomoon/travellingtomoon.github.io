@@ -45,6 +45,7 @@ Only seminars in which I served as the main speaker are listed below.
 
 ## Achievements
 - Finished half marathon within 2 hours, May 4, 2025, at Nanhaizi Park, Beijing.
+- Finished half marathon within 2 hours, 2022, at Xi'an.
 - Runner-up, U19 Division, China Amateur Athletic Union (CAAU) Basketball League, Beijing Region, 2020.
 - Fourth Place, U19 Division, China Amateur Athletic Union (CAAU) Basketball League, Beijing Region, 2018.
 
